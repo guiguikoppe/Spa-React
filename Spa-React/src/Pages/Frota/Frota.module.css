@@ -1,0 +1,95 @@
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 60px 20px;
+  text-align: center;
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+.titulo {
+  color: #ffcc00; /* Amarelo destaque */
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+.subtitulo {
+  color: #ae0fde; /* Roxo Neon */
+  font-weight: bold;
+  margin-bottom: 40px;
+}
+
+/* Arrumando a Bagunça do Grid */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+  margin-top: 20px;
+}
+
+/* Estilizando o Card Neon */
+.card {
+  background: linear-gradient(135deg, #1a1a1a 0%, #250335 100%);
+  border: 1px solid rgba(174, 15, 222, 0.2);
+  border-radius: 15px;
+  padding: 30px;
+  text-align: left;
+  transition: all 0.4s ease;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  border-color: #ae0fde;
+  box-shadow: 0 15px 30px rgba(174, 15, 222, 0.3);
+}
+
+.badge {
+  background: #ae0fde;
+  color: white;
+  display: inline-block;
+  padding: 5px 15px;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  margin-bottom: 15px;
+  align-self: flex-start;
+}
+
+.card h3 {
+  color: #ffffff;
+  margin-bottom: 10px;
+  font-size: 1.5rem;
+}
+
+.card p {
+  color: #cccccc;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  margin-bottom: 20px;
+}
+
+.btnInfo {
+  background: #1783bd;
+  color: #000;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  text-transform: uppercase;
+  transition: 0.3s;
+}
+
+.btnInfo:hover {
+  background: #ffffff;
+  transform: scale(1.02);
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
